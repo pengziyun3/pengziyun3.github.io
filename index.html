@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MindIE Motor 社区公开活动的技术进展与影响分析">
+<title>Motor 社区洞察</title>
+<style>
+:root{--paper:#f4f5f7;--card:#fff;--ink:#18212f;--muted:#687080;--line:#e4e7ec;--navy:#15283f;--blue:#346ee6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.8}a{color:inherit}.wrap{width:min(1040px,calc(100% - 48px));margin:auto}.hero{background:var(--navy);color:#fff;padding:70px 0 62px}.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:700;color:#a9c6f8}.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.25;margin:16px 0 20px}.hero p{max-width:760px;font-size:18px;color:#e4edf8;margin:0}.subline{font-size:13px;color:#b7c5d8;margin-top:24px}.section{padding:54px 0}.section-head{margin-bottom:25px}.section h2{font-size:26px;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.reports{display:grid;grid-template-columns:1fr 1fr;gap:20px}.report{display:flex;flex-direction:column;min-height:280px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;text-decoration:none;transition:border-color .18s,transform .18s}.report:hover{border-color:#8da9d9;transform:translateY(-2px)}.date{font-size:13px;font-weight:700;color:var(--blue);letter-spacing:.04em}.report h2{font-size:22px;line-height:1.5;margin:16px 0 12px}.report p{font-size:14px;color:#566174;margin:0 0 20px}.topics{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:24px}.topics span{font-size:12px;background:#edf3ff;color:#35588d;border-radius:5px;padding:3px 8px}.read{margin-top:auto;font-size:14px;font-weight:600;color:var(--blue)}.note{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--muted);font-size:12px}.note p{margin:5px 0}
+@media(max-width:760px){.wrap{width:calc(100% - 28px)}.hero{padding:44px 0}.hero p{font-size:16px}.reports{grid-template-columns:1fr}.section{padding:38px 0}.report{min-height:0;padding:24px}}
+@media print{body{background:#fff}.hero{padding:24px;background:#fff;color:var(--ink);border-bottom:2px solid var(--ink)}.hero p,.subline{color:var(--ink)}.eyebrow{color:var(--muted)}.report{break-inside:avoid}.wrap{width:100%}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="eyebrow">MINDIE MOTOR · COMMUNITY INTELLIGENCE</div>
+<h1>Motor 社区洞察</h1>
+<p>基于 Ascend/MindIE-Motor 主仓公开活动，整理近期技术进展、适用边界及其对 InferNex 的参考价值。</p>
+<p class="subline">以已合入 PR 为主要证据 · 分支回合去重 · 保留原始来源链接</p>
+</div></header>
+<main class="wrap">
+<section class="section"><div class="section-head"><h2>报告列表</h2><p>当前共两份报告，按报告日期排列。</p></div>
+<div class="reports">
+<a class="report" href="reports/motor-community-weekly-2026-12-07_2026-12-13.html">
+<div class="date">2026.12.07—2026.12.13 · 上周进展</div>
+<h2>输入安全、实例熔断与具体部署场景持续完善</h2>
+<p>重点覆盖多模态本地路径风险修复、实例反复重建熔断、独立 Coordinator 配置，以及 A5/950 缓存与 EPD 场景。</p>
+<div class="topics"><span>输入安全</span><span>故障恢复</span><span>独立部署</span><span>A5 / 950</span></div>
+<div class="read">阅读报告 →</div>
+</a>
+<a class="report" href="reports/motor-community-2026-12-07.html">
+<div class="date">截至 2026.12.07 · 近期进展</div>
+<h2>实例接入、KV 复用与运行保障能力持续演进</h2>
+<p>重点覆盖已有实例接入、故障恢复、共享池 KV 全局命中、Render 与 Messages 请求链路，以及部署运维能力。</p>
+<div class="topics"><span>实例接入</span><span>KV 复用</span><span>故障恢复</span><span>部署运维</span></div>
+<div class="read">阅读报告 →</div>
+</a>
+</div></section>
+<footer class="note"><p>说明：报告中的实现与测试情况依据公开 PR 描述整理，不代表逐项独立复测。</p><p>来源：Ascend/MindIE-Motor。证据链接跳转至 GitCode 原始 PR。</p></footer>
+</main>
+</body></html>
